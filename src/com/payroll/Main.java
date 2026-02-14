@@ -1,3 +1,10 @@
+/*
+ * Mata Kuliah     : Pemrograman Berbasis Objek
+ * Kelas           : IF504
+ * Nama Mahasiswa  : Robi Setia Permadi
+ * NIM             : 230401010102
+ */
+
 package com.payroll;
 
 import com.payroll.employee.HRD;
