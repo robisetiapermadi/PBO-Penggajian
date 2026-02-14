@@ -1,0 +1,31 @@
+package com.payroll.employee;
+
+import com.payroll.model.Employee;
+import com.payroll.model.Presensi;
+
+// Class Teknisi dengan kode TKN
+public class Teknisi extends Employee {
+    
+    private static final double GAJI_POKOK = 3000000;
+    private static final double TRANSPORT = 500000;
+    private static final double LEMBUR_PER_JAM = 5000;
+    private static final double TUNJANGAN_ISTRI = 200000;
+    private static final double TUNJANGAN_ANAK_1 = 75000;
+    private static final double TUNJANGAN_ANAK_LEBIH_1 = 150000;
+    
+    public Teknisi(String nip, String nama, Presensi presensi, boolean hasWife, int jumlahAnak) {
+        super(nip, nama, presensi, hasWife, jumlahAnak);
+        this.kodeJabatan = "TKN";
+        this.gajiPokok = GAJI_POKOK;
+        this.transport = TRANSPORT;
+        this.lemburPerJam = LEMBUR_PER_JAM;
+        this.tunjanganIstri = TUNJANGAN_ISTRI;
+        this.tunjanganAnak1 = TUNJANGAN_ANAK_1;
+        this.tunjanganAnakLebih1 = TUNJANGAN_ANAK_LEBIH_1;
+    }
+    
+    @Override
+    public String getNamaJabatan() {
+        return "Teknisi";
+    }
+}
